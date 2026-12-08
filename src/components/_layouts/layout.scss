@@ -1,0 +1,9 @@
+.layout {
+	$that: &;
+
+	&__header {}
+
+	&__content {
+		padding-top: 52px;
+	}
+}
