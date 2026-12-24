@@ -1,0 +1,121 @@
+.hero {
+	--hero_fs: clamp(30px, min(10.5vw, 18.5vh), 200px);
+	--hero_logo: clamp(130px, min(30vw, 56vh), 600px);
+
+	position: relative;
+	background-color: $black;
+	overflow: clip;
+	color: $white;
+
+	&__inner {
+		display: flex;
+		position: relative;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+		z-index: 1;
+		padding-top: clamp(60px, 8vh, 90px);
+		padding-bottom: clamp(60px, 9vh, 100px);
+		min-height: calc(100vh - 52px);
+		min-height: calc(100svh - 52px);
+		text-align: center;
+	}
+
+	&__title {
+		position: relative;
+		z-index: 1;
+		width: min-content;
+		max-width: 100%;
+		font-weight: 800;
+		font-size: var(--hero_fs);
+		line-height: 0.84;
+		font-family: $font_title;
+		hyphens: none;
+		letter-spacing: -0.01em;
+		text-transform: uppercase;
+		word-break: normal;
+		overflow-wrap: normal;
+	}
+
+	// нулевой по размеру блок — точка между заголовком и подписью,
+	// в которой по центру располагаются лучи и герб
+	&__picture {
+		display: flex;
+		position: relative;
+		justify-content: center;
+		align-items: center;
+		// зазор между строками = 0.42 высоты герба, поэтому герб
+		// наезжает на заголовок и подпись одинаково на всех ширинах
+		margin-top: calc(var(--hero_logo) * 0.21);
+		margin-bottom: calc(var(--hero_logo) * 0.21);
+		width: 0;
+		height: 0;
+		pointer-events: none;
+	}
+
+	&__rays {
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		// точка схода лучей в svg (881; 562) из viewBox 1802x964
+		transform: translate(-48.9%, -58.3%);
+		z-index: 0;
+		width: max(100vw, 175vh);
+		width: max(100vw, 175svh);
+		height: auto;
+	}
+
+	&__logo {
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		z-index: 2;
+		width: var(--hero_logo);
+		height: auto;
+	}
+
+	&__caption {
+		position: relative;
+		z-index: 3;
+		font-weight: 800;
+		font-size: calc(var(--hero_fs) * 0.82);
+		line-height: 1;
+		font-family: $font_title;
+		letter-spacing: -0.01em;
+		text-transform: uppercase;
+	}
+
+	&__footer {
+		position: absolute;
+		bottom: clamp(12px, 2vh, 22px);
+		left: 50%;
+		transform: translateX(-50%);
+		z-index: 4;
+
+		button {
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			transition: transform 0.25s ease-out;
+			border: 0;
+			background-color: transparent;
+			padding: 8px;
+
+			svg {
+				width: clamp(19px, 1.5vw, 28px);
+				height: auto;
+			}
+
+			@media (hover: hover) {
+				&:hover {
+					transform: translateY(3px);
+				}
+			}
+
+			&:active {
+				transform: translateY(6px);
+			}
+		}
+	}
+}
