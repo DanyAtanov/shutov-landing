@@ -4,6 +4,7 @@ import './global/base';
 import '../../components/header/header';
 import '../../components/hero/hero';
 import '../../components/best-section/best-section';
+import '../../components/prediction-section/prediction-section';
 //import '../images/svg/_sprite';
 import '../../components/_ui/modal/modal';
 
