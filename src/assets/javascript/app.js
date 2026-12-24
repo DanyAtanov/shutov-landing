@@ -3,6 +3,7 @@ import './global/base';
 //import { animateInList } from './utils/animation';
 import '../../components/header/header';
 import '../../components/hero/hero';
+import '../../components/best-section/best-section';
 //import '../images/svg/_sprite';
 import '../../components/_ui/modal/modal';
 

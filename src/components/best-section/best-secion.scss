@@ -1,0 +1,100 @@
+.best-section {
+	$that: &;
+
+		&__inner {
+		}
+
+		&__content {
+			display: flex;
+			flex-direction: column;
+			gap: 30px;
+
+			@include tablet-xl {
+				flex-direction: row;
+				justify-content: space-between;
+				gap: 50px;
+				align-items: center;
+			}
+		}
+
+		&__title {
+			font-family: $font_title;
+			font-weight: 900;
+			font-size: adapt(28px, 136px);
+			letter-spacing: 0.372px;
+			text-transform: uppercase;
+			line-height: 90%;
+			text-align: center;
+			display: flex;
+			flex-direction: column;
+			gap: 10px;
+
+			@include tablet-xl {
+				text-align: left;
+				flex: 0 1 1032px;
+			}
+		}
+
+		// подпись «Андрей ...», в которой gsap подменяет слово
+		&__caption {
+			display: block;
+			color: $green;
+			font-family: $font_text;
+			font-size: adapt(14px, 28px);
+			font-weight: 400;
+			line-height: 120%;
+			letter-spacing: 3.3px;
+		}
+
+		&__name {
+			display: inline-block;
+		}
+
+		&__age {
+			font-family: $font_title;
+			font-size: adapt(144px, 198px);
+			font-style: normal;
+			font-weight: 900;
+			line-height: 90%;
+			letter-spacing: 0.539px;
+			text-transform: uppercase;
+			text-align: center;
+			color: $green;
+			// цифры одинаковой ширины, чтобы счетчик не дергался
+			font-variant-numeric: tabular-nums;
+
+			@include tablet-xl {
+				flex: none;
+				flex-direction: column;
+				position: relative;
+				padding: 0 adapt(40px, 120px);
+				@include flex-center;
+
+
+				&::before {
+					content: '';
+					height: 100%;
+					width: 1px;
+					background-color: rgba($white, 0.3);
+					left: 0;
+					position: absolute;
+					top: 50%;
+					transform: translate3d(0, -50%, 0);
+					user-select: none;
+				}
+			}
+			
+			&::after {
+				content: attr(data-caption);
+				color: #F3F4EA;
+				text-align: center;
+				font-family: $font_text;
+				font-size: adapt(32px, 42px);
+				font-style: normal;
+				font-weight: 400;
+				line-height: 120%; /* 50.4px */
+				letter-spacing: -1.3px;
+				display: block;
+			}
+		}
+}

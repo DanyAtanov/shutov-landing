@@ -1,4 +1,5 @@
 .hero {
+	$that: &;
 	--hero_fs: clamp(30px, min(10.5vw, 18.5vh), 200px);
 	--hero_logo: clamp(130px, min(30vw, 56vh), 600px);
 

@@ -1,0 +1,28 @@
+<section class="best-section">
+	<div class="best-section__inner container">
+		<div class="best-section__content">
+			<h2
+				class="best-section__title"
+				x-data="{
+					names: ['Великий', 'Премудрый'],
+				}"
+				x-intersect.once="$dispatch('best:names', { names })"
+			>
+				<span class="best-section__caption">
+					Андрей <span class="best-section__name">Шутов</span>
+				</span>
+				World's <br />
+				Best Boss
+			</h2>
+			<div
+				class="best-section__age"
+				data-caption="года в деле"
+				x-data
+				x-intersect.once="$countdown('[data-age]', 1600, 99, 43)"
+			>
+				<span data-age>43</span>
+			</div>
+		</div>
+	</div>
+</section>
+

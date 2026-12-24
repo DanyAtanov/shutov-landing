@@ -11,6 +11,11 @@
 		padding-right: 30px;
 		padding-left: 30px;
 	}
+
+		@include tablet-xl {
+		padding-right: 50px;
+		padding-left: 50px;
+	}
 }
 
 %container-out {
@@ -29,7 +34,5 @@
 	@include tablet-xl {
 		margin-right: 0;
 		margin-left: 0;
-		padding-right: 0;
-		padding-left: 0;
 	}
 }
