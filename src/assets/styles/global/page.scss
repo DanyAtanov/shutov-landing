@@ -15,12 +15,12 @@ html {
 	}
 
 	@include laptop {
-		@include scrollbar(gray, pink);
+		@include scrollbar(#2B3129, $green);
 	}
 }
 
 body {
-	background: $white;
+	background: $black;
 	color: $color_text;
 	font-weight: 400;
 	font-size: 14px;
@@ -56,10 +56,6 @@ body {
 			pointer-events: all;
 		}
 	}
-}
-
-b {
-	color: $black;
 }
 
 a:not([class]) {

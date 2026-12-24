@@ -22,29 +22,34 @@
 	<!-- /Favicon -->
 	<title>{{ htmlWebpackPlugin.options.title }}</title>
 
-	{{!--
-	<link
-		rel="preconnect"
-		href="https://fonts.googleapis.com"
-	>
-	<link
-		rel="preconnect"
-		href="https://fonts.gstatic.com"
-		crossorigin
-	>
-	<link
-		href="https://fonts.googleapis.com/css2?family=Inter:wght@500&display=swap"
-		rel="preload"
-		as="font"
-	> --}}
-
 	<link
 		rel="preload"
-		href="/assets/fonts/CeraPro-Regular.woff2"
+		href="/assets/fonts/Inter-Cyrillic.woff2"
 		as="font"
 		type="font/woff2"
 		crossorigin
-	>
+	/>
+	<link
+		rel="preload"
+		href="/assets/fonts/Inter-Latin.woff2"
+		as="font"
+		type="font/woff2"
+		crossorigin
+	/>
+	<link
+		rel="preload"
+		href="/assets/fonts/Jost-Cyrillic.woff2"
+		as="font"
+		type="font/woff2"
+		crossorigin
+	/>
+	<link
+		rel="preload"
+		href="/assets/fonts/Jost-Latin.woff2"
+		as="font"
+		type="font/woff2"
+		crossorigin
+	/>
 	{{#if yandexMap}}
 	<script
 		src="https://api-maps.yandex.ru/2.1/?apikey=55930e2b-c598-4ddf-8a0d-22064a3d1d6e&lang=ru_RU"
